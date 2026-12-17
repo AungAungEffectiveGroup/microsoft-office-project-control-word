@@ -6,7 +6,7 @@
 - Topic number: `03`
 - Topic title: `Create a clear project brief from raw information`
 - Proposed stable chapter ID: `topic-03-clear-project-brief-from-raw-information`
-- Production status: `Planned — source research started, chapter drafting not started`
+- Production status: `Drafting complete — review and layout pending`
 - Chapter order: Immediately after Topic 02
 - Primary output: Myanmar-language chapter source file
 - Related reusable workflow: `word-dotx-project-template`
