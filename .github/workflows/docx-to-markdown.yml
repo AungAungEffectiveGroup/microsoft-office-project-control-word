@@ -1,0 +1,83 @@
+name: Convert DOCX to Markdown
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - '**/*.docx'
+      - '**/*.DOCX'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: docx-to-markdown-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    name: Convert changed DOCX files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install Pandoc
+        shell: bash
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install --yes pandoc
+
+      - name: Find changed DOCX files
+        id: changed-docx
+        shell: bash
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          if [[ "$BEFORE_SHA" == "0000000000000000000000000000000000000000" ]]; then
+            git ls-tree -r --name-only "$AFTER_SHA" -- '*.docx' '*.DOCX' > changed-docx.txt
+          else
+            git diff --name-only --diff-filter=AM "$BEFORE_SHA" "$AFTER_SHA" -- '*.docx' '*.DOCX' > changed-docx.txt
+          fi
+          sed -i '/^$/d' changed-docx.txt
+          echo "Changed DOCX files:"
+          cat changed-docx.txt || true
+          if [[ -s changed-docx.txt ]]; then
+            echo "has_files=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_files=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Convert DOCX files to Markdown
+        if: steps.changed-docx.outputs.has_files == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          while IFS= read -r source; do
+            python3 .github/scripts/convert_docx_to_markdown.py "$source"
+          done < changed-docx.txt
+
+      - name: Commit generated Markdown
+        if: steps.changed-docx.outputs.has_files == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Stage only the Markdown files produced from this push's DOCX files.
+          # Do not stage unrelated user-edited Markdown files.
+          while IFS= read -r source; do
+            git add -- "${source%.*}.md"
+          done < changed-docx.txt
+          if git diff --cached --quiet; then
+            echo "No Markdown changes to commit."
+            exit 0
+          fi
+          git commit -m "docs: auto-convert changed DOCX files to Markdown [skip ci]"
+          git push
