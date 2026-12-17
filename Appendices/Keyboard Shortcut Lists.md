@@ -152,7 +152,90 @@ Accessibility ကို Shortcut တစ်ခုတည်းနဲ့ ပြီ�
 
 အဖွဲ့အစည်းတစ်ခုရဲ့ SOP ထဲမှာ Shortcut ထည့်ရေးမယ်ဆိုရင် `Word for Windows desktop`, `Word for Mac`, `Word for the web` ထဲက ဘယ် environment ကို အသုံးပြုနေသလဲဆိုတာ အရင်ဆုံးဖော်ပြပါ။
 
-## ၁၀။ Project-control အတွက် Shortcut checklist
+## ၁၀။ ထပ်တိုးအသုံးဝင်သော shortcuts
+
+Microsoft ရဲ့ official list ကို ထပ်မံစစ်ဆေးတဲ့အခါ Project Document တည်ဆောက်ခြင်း၊ template စမ်းသပ်ခြင်း၊ table data ဖြည့်ခြင်းနဲ့ review လုပ်ခြင်းအတွက် အောက်ပါ shortcuts တွေကိုလည်း ထည့်သွင်းထားသင့်ကြောင်း တွေ့ရပါတယ်။
+
+### Ribbon, AutoSave နှင့် document window
+
+| လုပ်ဆောင်ချက် | Shortcut | အသုံးပြုပုံ |
+|---|---|---|
+| Ribbon ပြရန်/ဖျောက်ရန် | `Ctrl + F1` | Document area ကို ကျယ်စေခြင်း၊ Ribbon commands ပြန်ဖွင့်ခြင်း |
+| Ribbon Key Tips ဖွင့်ရန် | `Alt` သို့မဟုတ် `F10` | UI command တစ်ခုကို keyboard နဲ့ရွေးရန် |
+| Ribbon group များအကြား ရွှေ့ရန် | `Ctrl + Left/Right Arrow` | `Home`, `Insert`, `Layout` စတဲ့ command group များသို့သွားရန် |
+| AutoSave on/off | `Alt, Z, A` | OneDrive/SharePoint stored document ရဲ့ AutoSave status စစ်ရန် |
+| Document window တစ်ခုမှတစ်ခုသို့ ရွှေ့ရန် | `Ctrl + F6` | Word document အများကြီး ဖွင့်ထားတဲ့အခါ အသုံးပြုရန် |
+| Document window split ဖယ်ရန် | `Alt + Shift + C` သို့မဟုတ် `Ctrl + Alt + S` | Long document နှစ်နေရာတစ်ပြိုင်နက်ကြည့်ပြီး ပြန်ပိတ်ရန် |
+
+### Lists နှင့် comments workflow
+
+| လုပ်ဆောင်ချက် | Shortcut |
+|---|---|
+| Bulleted list ဖန်တီးရန် | `Ctrl + Period (.)` |
+| Numbered list ဖန်တီးရန် | `Ctrl + Slash (/)` |
+| Comments pane ပြရန်/ဖျောက်ရန် | `Alt + Period, R, K` သို့မဟုတ် `Alt + Windows logo key, R, K` |
+| နောက် Comment thread သို့သွားရန် | `Down Arrow` — Comments pane ကို focus ထားပြီး |
+| အရင် Comment thread သို့သွားရန် | `Up Arrow` — Comments pane ကို focus ထားပြီး |
+| Comment thread ချဲ့ရန် | `Right Arrow` |
+| Comment thread ခေါက်ရန် | `Left Arrow` |
+| Comment/reply တင်ရန် | `Ctrl + Enter` |
+| Comment draft ပယ်ဖျက်ရန် | `Esc` |
+
+`Ctrl + Shift + L` ကို Word version အချို့မှာ Bulleted list အတွက် အသုံးပြုနိုင်သေးပေမယ့် Microsoft ရဲ့ လက်ရှိ Windows shortcut list မှာ `Ctrl + Period (.)` ကို Bulleted list နဲ့ `Ctrl + Slash (/)` ကို Numbered list အဖြစ် ဖော်ပြထားပါတယ်။ အသုံးပြုနေတဲ့ Word version မှာ မအလုပ်လုပ်ရင် `Home` tab ရဲ့ `Key Tips` ကို အတည်ပြုပါ။
+
+### Tables အတွင်း navigation
+
+| လုပ်ဆောင်ချက် | Shortcut |
+|---|---|
+| နောက် Table cell သို့သွားရန် | `Tab` |
+| အရင် Table cell သို့ပြန်သွားရန် | `Shift + Tab` |
+| Row ရဲ့ ပထမ cell သို့သွားရန် | `Alt + Home` |
+| Row ရဲ့ နောက်ဆုံး cell သို့သွားရန် | `Alt + End` |
+| Column ရဲ့ ပထမ cell သို့သွားရန် | `Alt + Page Up` |
+| Column ရဲ့ နောက်ဆုံး cell သို့သွားရန် | `Alt + Page Down` |
+| Row တစ်ကြောင်းအပေါ်/အောက် ရွှေ့ရန် | `Alt + Shift + Up/Down Arrow` |
+| Table cell ထဲမှာ Tab character ထည့်ရန် | `Ctrl + Tab` |
+| Table cell ထဲမှာ paragraph အသစ်ထည့်ရန် | `Enter` |
+
+Action Register, Responsibility Matrix, Deliverables table နဲ့ Document Control table တွေကို ဖြည့်တဲ့အခါ ဒီ Table navigation shortcuts တွေက mouse သုံးတာထက် ပိုမြန်နိုင်ပါတယ်။
+
+### Document views, Outline နှင့် zoom
+
+| လုပ်ဆောင်ချက် | Shortcut |
+|---|---|
+| `Read Mode` ပြောင်းရန် | `Alt, W, F` |
+| `Print Layout` ပြောင်းရန် | `Ctrl + Alt + P` |
+| `Outline` view ပြောင်းရန် | `Ctrl + Alt + O` |
+| `Draft` view ပြောင်းရန် | `Ctrl + Alt + N` |
+| Heading ကို level မြှင့်ရန် (Outline view) | `Alt + Shift + Left Arrow` |
+| Heading ကို level လျှော့ရန် (Outline view) | `Alt + Shift + Right Arrow` |
+| Selected paragraph အပေါ်/အောက် ရွှေ့ရန် | `Alt + Shift + Up/Down Arrow` |
+| Zoom in | `Ctrl + Plus (+)` |
+| Zoom out | `Ctrl + Minus (-)` |
+| Zoom 100% ပြန်ထားရန် | `Ctrl + 0` |
+
+`Outline` view က Heading hierarchy ကို စစ်ရန်အသုံးဝင်ပြီး `Print Layout` က final page appearance စစ်ရန် အသုံးဝင်ပါတယ်။ Template အသစ်ကို စမ်းသပ်ရာမှာ view တစ်မျိုးတည်းနဲ့ မစစ်ဘဲ Outline, Print Layout နဲ့ Accessibility workflow သုံးမျိုးလုံးကို စစ်ပါ။
+
+### Function keys နှင့် fields
+
+| လုပ်ဆောင်ချက် | Shortcut |
+|---|---|
+| Word Help ဖွင့်ရန် | `F1` |
+| Print Preview area ဖွင့်ရန် | `Ctrl + F2` |
+| Last action ပြန်လုပ်ရန် | `F4` |
+| `Go To` dialog ဖွင့်ရန် | `F5` |
+| Bookmark dialog ဖွင့်ရန် | `Ctrl + Shift + F5` |
+| Spelling/Grammar `Editor` pane ဖွင့်ရန် | `F7` |
+| Thesaurus ဖွင့်ရန် | `Shift + F7` |
+| Save လုပ်ရန် | `Shift + F12` သို့မဟုတ် `Alt + Shift + F2` |
+| Save As dialog ဖွင့်ရန် | `F12` |
+| TOC entry mark လုပ်ရန် | `Alt + Shift + O` |
+| Citation entry mark လုပ်ရန် | `Alt + Shift + I` |
+| Index entry mark လုပ်ရန် | `Alt + Shift + X` |
+
+`F4` ကို repeatable formatting/action ပြန်လုပ်ရန်၊ `F5` ကို သီးခြား page/bookmark/location သို့သွားရန်၊ `F7` ကို final quality check အတွက် သုံးနိုင်ပါတယ်။ `Alt + Shift + O`, `Alt + Shift + I`, `Alt + Shift + X` တို့က advanced references/indexing workflow အတွက် ဖြစ်ပြီး စာအုပ်ရဲ့ သက်ဆိုင်ရာ Topic ရောက်တဲ့အခါ ထပ်မံရှင်းပြနိုင်ပါတယ်။
+
+## ၁၁။ Project-control အတွက် Shortcut checklist
 
 - `Ctrl + S` နဲ့ အလုပ်လုပ်နေတဲ့ Document ကို မကြာခဏ Save လုပ်ထားပါ။
 - Version အသစ်ခွဲရန် `F12` သို့မဟုတ် `Ctrl + Shift + S` ကိုသုံးပြီး file name, location, status ကို စစ်ပါ။
