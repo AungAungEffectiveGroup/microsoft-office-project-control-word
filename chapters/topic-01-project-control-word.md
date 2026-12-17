@@ -120,6 +120,8 @@ Project team က Client ဆီကို `Project Brief` တစ်စောင်
 
 Microsoft ရဲ့ Keyboard shortcuts guide က US keyboard layout ကို အခြေခံထားပြီး Shortcut တချို့ဟာ Word version နဲ့ platform အလိုက် ကွာနိုင်တယ်လို့ သတိပေးထားပါတယ်။ Windows Word အတွက် အောက်ပါ Shortcut တွေကို Project Document workflow မှာ အသုံးများပါတယ်။ [10]
 
+အသေးစိတ် Keyboard Shortcut စာရင်းကို [See Keyboard Shortcut Lists page](Appendices/Keyboard%20Shortcut%20Lists.md) မှာ လုပ်ဆောင်ချက်အလိုက် ဆက်လက်ဖတ်ရှုနိုင်ပါတယ်။ အဲဒီ Appendix မှာ `Save As`, `Export`, `Print`, `Find`, `Navigation`, `Heading Styles`, `Track Changes`, `Comments`, `TOC`, `Accessibility` နဲ့ Project-control checklist တွေကို သီးခြားရှင်းပြထားပါတယ်။
+
 | လုပ်ဆောင်ချက် | Keyboard Shortcut |
 |---|---|
 | Document အသစ်ဖန်တီးရန် | `Ctrl + N` |

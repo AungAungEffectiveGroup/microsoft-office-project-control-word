@@ -35,3 +35,7 @@ Sharing, permission, and platform-comparison sources:
 Beginner resource:
 
 - More Understandable Resources — `references/More Understandable Resources.md`
+
+Appendix:
+
+- Keyboard Shortcut Lists — `Appendices/Keyboard Shortcut Lists.md`

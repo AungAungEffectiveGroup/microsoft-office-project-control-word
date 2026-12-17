@@ -23,6 +23,12 @@ Every topic should normally contain a topic title and purpose, what the Word fea
 
 Keep separate concepts in separate headings. Preserve the relationship between heading, explanation, steps, examples, warnings, and source links. If a topic is broad, create additional subheadings and pages rather than shrinking body text.
 
+## Keyboard shortcut appendix
+
+Keep the chapter's shortcut section as a short, topic-specific quick reference and place the comprehensive lists in a separate `Appendices/` Markdown file. The appendix should group shortcuts by project-document workflow: file control (`Save`, `Save As`, `Open`, `Close`), output (`Export`, PDF, `Print Preview`), navigation, selection/editing, formatting and Heading Styles, review (`Comments`, `Track Changes`, `Accept`, `Reject`), references/fields (`TOC`, `F9`), and accessibility/quality checks. Include UI paths where Microsoft does not provide a single universal shortcut, especially for `Export`.
+
+Use Microsoft’s official shortcut page as the source. State the target environment, normally Word for Windows desktop with a US keyboard layout, and clearly label Word for Mac or Word for the web differences. Do not invent version-independent shortcuts. For Ribbon commands, explain that `Alt` displays version-dependent `Key Tips`; for commands such as `Export`, use `Alt + F`/`File` or `Alt + Q`/Search and confirm the visible Key Tip. Link every topic's quick-reference section to the stable appendix target, for example `[See Keyboard Shortcut Lists page](Appendices/Keyboard%20Shortcut%20Lists.md)`.
+
 ## Sharing permission and storage-platform decision
 
 Explain sharing as two related but different decisions: **who can access the file** and **which platform provides collaboration/version control**. Do not describe sharing as OneDrive and SharePoint only.
