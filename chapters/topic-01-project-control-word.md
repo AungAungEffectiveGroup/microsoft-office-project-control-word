@@ -17,7 +17,7 @@ Project Document တစ်ခုဟာ စာပိုဒ်တွေ၊ ပု�
 - **Structure:** Heading, subheading, paragraph, table, appendix စတဲ့ အစိတ်အပိုင်းတွေကို စနစ်တကျခွဲခြားခြင်း။
 - **Navigation:** `Heading Styles` ကနေ အလိုအလျောက် `Table of Contents` တည်ဆောက်ပြီး စာဖတ်သူက သက်ဆိုင်ရာအပိုင်းကို အမြန်သွားနိုင်အောင် ပြုလုပ်ခြင်း။
 - **Review:** `Track Changes`, `Comments`, `Accept` နဲ့ `Reject` တို့ကနေ ပြင်ဆင်ချက်နဲ့ ဆုံးဖြတ်ချက်တွေကို ခွဲခြားထားခြင်း။
-- **Collaboration:** OneDrive သို့မဟုတ် SharePoint ပေါ်မှာ ဖိုင်တစ်ခုတည်းကို ခွင့်ပြုချက်အလိုက် မျှဝေပြီး အဖွဲ့လိုက်လုပ်ဆောင်ခြင်း။
+- **Collaboration:** OneDrive/SharePoint ရဲ့ Word-native co-authoring ကို အသုံးပြုခြင်း၊ သို့မဟုတ် Google Drive ရဲ့ Office-file sharing workflow ကို ကန့်သတ်ချက်နဲ့အတူ အသုံးပြုခြင်း။
 - **Version control:** ပြီးခဲ့တဲ့ version တွေကို ပြန်ကြည့်နိုင်ခြင်းနဲ့ လိုအပ်ရင် previous version ကို ပြန်ယူနိုင်ခြင်း။
 - **Output control:** Approved document ကို layout မပျက်အောင် PDF အဖြစ် ထုတ်ပေးခြင်း။
 - **Quality and accessibility:** `Accessibility Checker` နဲ့ Heading order, alt text, table structure, hyperlink text, color contrast စတာတွေကို စစ်ဆေးခြင်း။
@@ -59,6 +59,16 @@ Microsoft ရဲ့ co-authoring guide အရ Word Document ကို Share လ�
 Project control အမြင်နဲ့ဆိုရင် လူတိုင်းကို `Project_Brief_Final_v7_revised_final2.docx` လို copy တစ်ခုစီ ပို့နေမယ့်အစား ခွင့်ပြုချက်ပါဝင်တဲ့ shared location တစ်ခုမှာ Master Document တစ်ခုထားတာ ပိုပြီးထိန်းချုပ်နိုင်ပါတယ်။ ဒါပေမယ့် Share လုပ်တာနဲ့ လူတိုင်းကို Edit permission ပေးရမယ်လို့ မဆိုလိုပါဘူး။ ဖတ်ရှုသူ၊ Comment ထည့်သူ၊ Edit လုပ်သူ၊ Approve လုပ်သူတို့ရဲ့ ခွင့်ပြုချက်ကို သီးခြားစဉ်းစားရပါမယ်။
 
 `Share` ကို အသုံးပြုမယ့်အခါ Document ကို OneDrive ထဲမှာ Save ထားပြီး Share dialog မှာ သက်ဆိုင်ရာလူတွေကို ထည့်ကာ Permission ကို သတ်မှတ်နိုင်ပါတယ်။ Microsoft ရဲ့ Share guide မှာ အဲဒီလုပ်ဆောင်ချက်ကို `Share`, လူအမည် သို့မဟုတ် email ထည့်ခြင်း၊ Permission ပြင်ခြင်းနဲ့ `Send` လုပ်ခြင်းအဖြစ် ဖော်ပြထားပါတယ်။ [5]
+
+### OneDrive/SharePoint နဲ့ Google Drive ကို ဘယ်လိုခွဲသုံးမလဲ
+
+Sharing Permission က OneDrive နဲ့ SharePoint မှာပဲ ရှိတာ မဟုတ်ပါဘူး။ Google Drive မှာလည်း `Viewer`, `Commenter`, `Editor` ဆိုတဲ့ Role တွေ၊ `Restricted` နဲ့ `Anyone with the link` ဆိုတဲ့ General access ရွေးချယ်စရာတွေ ရှိပါတယ်။ `.docx` ဖိုင်ကို Google Drive ထဲ Upload လုပ်ပြီး Google ရဲ့ web workflow ကနေ edit, comment, collaborate လုပ်နိုင်သလို `Drive for desktop` နဲ့ Office file ကို sync လုပ်နိုင်ပါတယ်။ [11] [12]
+
+သို့သော် Google Drive ရဲ့ sharing နဲ့ Office-file workflow ကို Microsoft Word ရဲ့ native co-authoring/versioning နဲ့ တူတယ်လို့ မယူဆသင့်ပါဘူး။ Microsoft ရဲ့ official SharePoint collaboration guidance မှာ OneDrive သို့မဟုတ် SharePoint ထဲမှာ သိမ်းထားတဲ့ Word Document တွေအတွက် co-authoring ကို support လုပ်တယ်လို့ ဖော်ပြပြီး **Microsoft does not support co-authoring documents stored on Google Drive** လို့လည်း တိတိကျကျ သတ်မှတ်ထားပါတယ်။ [13]
+
+ဒါကြောင့် Project team အားလုံးက Microsoft 365 သုံးပြီး `Track Changes`, `Comments`, `AutoSave`, `Co-authoring` နဲ့ `Version history` ကို Word workflow တစ်ခုတည်းအဖြစ် သုံးချင်ရင် OneDrive သို့မဟုတ် SharePoint ကို Master location အဖြစ် ရွေးပါ။ Google Drive ကိုတော့ ဖိုင်သိမ်းရန်၊ link share လုပ်ရန်၊ `Viewer`/`Commenter`/`Editor` access သတ်မှတ်ရန်၊ Google workflow အတွင်း Office file ကို review လုပ်ရန် သုံးနိုင်ပါတယ်။ Platform နှစ်ခုလုံးကို သုံးမယ်ဆိုရင် ဘယ်နေရာက `Master` လဲ၊ ဘယ်ဖိုင်က `For Review` လဲ၊ Approved output ကို ဘယ်မှာသိမ်းမလဲဆိုတာ အရင်ဆုံး သတ်မှတ်ပါ။
+
+Permission နဲ့ Access ကို စတင်လေ့လာနေသူများအတွက် [More Understandable Resources](dk-big-idea-myanmar-ebook/references/More%20Understandable%20Resources.md) ကို ဖတ်နိုင်ပါတယ်။ အဲဒီ Resource မှာ Role တစ်ခုချင်းစီ၊ Platform ကွာခြားချက်၊ Project status နဲ့ လက်တွေ့ sharing examples တွေကို ရိုးရှင်းစွာ ခွဲရှင်းထားပါတယ်။
 
 ### ၅။ Version history နဲ့ Approved copy ကို ခွဲခြားပေးခြင်း
 
@@ -130,7 +140,7 @@ Microsoft ရဲ့ Keyboard shortcuts guide က US keyboard layout ကို �
 - Heading တစ်ခုချင်းစီမှာ Built-in `Heading Style` သုံးထားပြီလား။
 - `Table of Contents` ကို Automatic style နဲ့ ထည့်ပြီး Update လုပ်ထားပြီလား။
 - Review အတွက် `Track Changes` နဲ့ `Comments` ကို သုံးထားပြီး Open changes တွေကို ရှင်းလင်းထားပြီလား။
-- Shared Document ရဲ့ Permission ကို သက်ဆိုင်ရာ Role အလိုက် သတ်မှတ်ထားပြီလား။
+- Shared Document ရဲ့ Permission ကို `Viewer`, `Commenter`, `Editor` Role အလိုက် သတ်မှတ်ထားပြီလား။ `Master` location နဲ့ `For Review`/`Approved` status ကို ရှင်းရှင်းလင်းလင်း သတ်မှတ်ထားပြီလား။
 - Approved version နဲ့ For Review version ကို ခွဲခြားသိနိုင်ပြီလား။
 - PDF မထုတ်ခင် `Review > Check Accessibility` ကို run လုပ်ထားပြီလား။
 - PDF ထဲမှာ မလိုတဲ့ markup နဲ့ comment တွေ ကျန်နေသေးလား။
@@ -148,3 +158,6 @@ Microsoft ရဲ့ Keyboard shortcuts guide က US keyboard layout ကို �
 [8]: https://support.microsoft.com/en-us/accessibility/office-accessibility/create-accessible-pdfs "Create accessible PDFs"
 [9]: https://support.microsoft.com/en-us/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities "Make your Word documents accessible to people with disabilities"
 [10]: https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word "Keyboard shortcuts in Word"
+[11]: https://support.microsoft.com/en-us/word/manage-access-to-your-word-documents "Manage access to your Word documents"
+[12]: https://support.google.com/drive/answer/9406611?hl=en "Google Drive: Work with Microsoft Office files"
+[13]: https://support.microsoft.com/en-us/sharepoint/get-started-with-sharepoint/document-collaboration-and-co-authoring "Document collaboration and co-authoring"
