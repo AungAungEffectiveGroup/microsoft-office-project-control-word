@@ -9,6 +9,12 @@
 - Production status: `Planned — source research complete, chapter drafting not started`
 - Chapter order: Immediately after Topic 01
 
+Reusable template skill:
+
+- `word-dotx-project-template` — use the packaged skill for the detailed `.dotx` creation, testing, governance, and sharing workflow.
+- Packaged skill: [word-dotx-project-template.skill](../../dotx_skill_output/word-dotx-project-template-v0.1/word-dotx-project-template.skill)
+- Myanmar workflow reference: [DOTX template workflow](../../word_dotx_project_skill_parent/word-dotx-project-template/references/dotx-template-workflow-my.md)
+
 ## Topic purpose
 
 ဒီ Topic မှာ Project team က report, brief, meeting minutes, requirements, action register နဲ့ handover documents တွေကို တစ်ကြိမ်ပြီးတစ်ကြိမ် အစမှ ပြန်မတည်ဆောက်ဘဲ ပြန်လည်အသုံးပြုနိုင်တဲ့ Word document structure တစ်ခု ဘယ်လိုတည်ဆောက်မလဲဆိုတာ ရှင်းပြမယ်။ Structure ဆိုတာ cover page လှပအောင်လုပ်ခြင်းသာ မဟုတ်ဘဲ file purpose, owner, status, headings, styles, standard sections, review fields, output rules နဲ့ template governance တို့ကို တစ်ခုတည်းသော repeatable pattern အဖြစ် သတ်မှတ်ခြင်းဖြစ်ကြောင်း အဓိကထားရေးမယ်။
@@ -96,3 +102,4 @@ Appendix A — Supporting evidence
 - Official Microsoft URLs remain clickable and are listed in the Topic 02 source map.
 - The chapter includes a test step: create a new document from the template and verify that styles, fields, sections, and status controls behave as intended.
 - The final chapter will be added topic by topic, then the Skill package and GitHub repository will be updated with a new commit.
+- The reusable `word-dotx-project-template` skill is packaged separately so future Word project-template tasks can reuse the same process without copying Topic 02 prose.
